@@ -1,7 +1,7 @@
 {
   "name": "fxmacrodata",
   "displayName": "FXMacroData",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Official economic data, release calendars and actual release times, with source-linked charts, release replays and FX backtests.",
   "author": {
     "name": "FXMacroData",
@@ -23,5 +23,7 @@
     "cot",
     "backtesting",
     "mcp"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://fxmacrodata.com/privacy?utm_source=claude&utm_medium=plugin_directory&utm_campaign=fxmacrodata_plugin&utm_content=privacy"
 }
