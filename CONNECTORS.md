@@ -1,6 +1,6 @@
 # FXMacroData connector
 
-The native host connects over HTTP to `https://mcp.fxmacrodata.com/mcp`. The default configuration is keyless. Tools are discovered dynamically; their connected input schemas are authoritative. This reference documents the plugin's workflow coverage without freezing the server's tool list.
+The native host connects over HTTP to `https://mcp.fxmacrodata.com/mcp`. The default configuration is keyless. This reference documents the plugin's read-only macroeconomic and FX research workflows.
 
 All listed tools are available through the host's ordinary MCP tool selection. The macro-research command routes requests across them; the focused commands combine relevant tools into usable work products. Access and App rendering support vary by tool and host.
 
@@ -15,15 +15,13 @@ All listed tools are available through the host's ordinary MCP tool selection. T
 | `cot_data`, `commodities`, `risk_sentiment`, `market_sessions`, `seasonality` | Positioning, commodities, sentiment, sessions and seasonal patterns | currency-context / macro-research |
 | `official_datasets` | Official dataset families and their components | macro-research |
 | `organisation_search`, `organisation_profile` | Official organisations and their publications | macro-research |
-| `geopolitical_history`, `geopolitical_event`, `geopolitical_event_reaction`, `geopolitical_event_revisions`, `geopolitical_sources` | Sourced maritime, sanctions and conflict-zone event history | macro-research |
 | `plot_visual_artifact`, `release_calendar_visual_artifact` | Charts and the calendar view; table fallback when Apps cannot render | all research workflows |
 | `macro_briefing_task`, `macro_heatmap_task` | Multi-step briefing and heatmap outputs | macro-brief / macro-research |
-| `event_impact_replay_task`, `fx_backtest_task`, `fx_trade_setup_task` | Release replays, spot FX backtests and research trade setups | release-context / macro-research |
-| `research_run_*`, `research_paper_*` | A signed-in subscriber's own saved research studies and simulated paper accounts | macro-research |
+| `event_impact_replay_task`, `fx_backtest_task` | Historical release replays and spot FX backtests | release-context / macro-research |
 
-## What the tools can change
+## Read-only scope
 
-Data tools are read-only. The `research_run_*` and `research_paper_*` tools save, pause, archive or cancel only the signed-in subscriber's own research studies and simulated paper accounts. No tool places live orders, moves money or changes account settings.
+All documented plugin workflows are read-only. No tool places live orders, moves money or changes account settings.
 
 ## Transport boundaries
 

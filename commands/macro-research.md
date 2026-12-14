@@ -5,7 +5,7 @@ argument-hint: "<research question> [currency, indicator, date range or as-of cu
 
 # Macro research
 
-Use both research skills and the complete [tool reference](../CONNECTORS.md). Determine the requested output, scope and time bounds. Discover the currently connected tool inventory; use `mcp_capabilities` only when capability or rendering support is unclear. Use the actual input schema for every call.
+Use both research skills and the complete [tool reference](../CONNECTORS.md). Determine the requested output, scope and time bounds. Check the available tools; use `mcp_capabilities` only when capability or rendering support is unclear. Use the actual input schema for every call.
 
 Choose the smallest set of relevant tools. All tools advertised by the connected server remain available through the native MCP host; this command is a router, not an endpoint allowlist.
 
@@ -13,9 +13,7 @@ Choose the smallest set of relevant tools. All tools advertised by the connected
 - Official dataset families: `official_datasets` supports the endpoint taxonomy and dataset/component values in its schema. Preserve that taxonomy instead of renaming it to fit a narrative.
 - Curves, prices, factors, FX and positioning: use currency-context and retain original units, source dates and pair direction.
 - Historical research: use `event_impact_replay_task` and `fx_backtest_task` only for questions their schemas support. Verify returned publication and revision evidence; do not assume a current snapshot recreates past knowledge.
-- Events: the `geopolitical_*` tools return sourced maritime, sanctions and conflict-zone records with their date basis and revision history.
-- Saved research: the `research_run_*` and `research_paper_*` tools change only the signed-in subscriber's own saved studies and simulated paper accounts. Confirm with the user before any call that cancels, archives, flattens or reveals a holdout.
-- Broader research tasks: choose a matching briefing, heatmap, replay, backtest or trade-setup tool only when the user requests it. Preserve the task's uncertainty, model assumptions and access limits. Generated trade ideas are research material for human review, never instructions to transact.
+- Broader research tasks: choose a matching briefing, heatmap, replay or historical backtest tool only when the user requests it. Preserve the task's uncertainty, model assumptions and access limits. Outputs are historical research material, never investment advice or instructions to transact.
 - Charts: use `plot_visual_artifact` for indicator, FX, commodity and positioning charts, and `release_calendar_visual_artifact` for the calendar view. Fall back to tables if Apps cannot render.
 - Authentication: use the host's own connection flow. Never accept terms, purchase, submit payment or transmit a credential on behalf of the user.
 
